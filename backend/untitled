@@ -1,0 +1,17 @@
+io => server
+socket => server
+
+on => listner
+emit => event fire krna
+// custom event
+  // socket.on("message", (data)=>{
+  //   console.log('message recieved');
+  //   console.log(data);
+    
+  // })
+
+
+
+// io-> pura server socket-> single user
+
+// builtin event => connection, disconnect
